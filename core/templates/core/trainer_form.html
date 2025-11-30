@@ -1,0 +1,7 @@
+<h1>Create Trainer</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<a href="{% url 'trainer_list' %}">Back to Trainers</a>
